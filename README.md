@@ -120,6 +120,7 @@ Processing Unit (GPU).
 
 > Tools for development and debugging WebGL
 
+* [CLIPER](https://github.com/dhhdhdxhxhx252-alt/cliper) - Chrome extension that reconstructs meshes, PBR materials and textures from live WebGL pages and exports GLB/OBJ/STL/USDZ, with an in-page editor.
 * [Khronos Dev Tools](https://github.com/KhronosGroup/WebGLDeveloperTools) - Useful WebGL developer tools, intended to be used as an ES6 module.
 * [Spector.js](https://spector.babylonjs.com/) - Agnostic JavaScript framework for exploring and troubleshooting your WebGL scenes.
 * [WebGL GLSL Editor](https://marketplace.visualstudio.com/items?itemName=raczzalan.webgl-glsl-editor) - GLSL language support extension for Visual Studio Code.
